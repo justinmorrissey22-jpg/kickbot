@@ -1,7 +1,7 @@
 {
-  "token": "BOT TOKEN",
+  "token": "a2c40e55af46c4a82e4bb1447e0910f03c72f85f18260e21863f57f9ec15d2a4",
   "maxInactivity": 86400000,
   "warnDelay": 43200000,
   "warnMessagesChannel": "CHANNEL ID",
-  "testing": false
+  "testing": true
 }
